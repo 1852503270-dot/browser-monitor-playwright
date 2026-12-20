@@ -1,0 +1,24 @@
+{
+  "url": "http://127.0.0.1:8765/",
+  "selector": "#metric-value",
+  "interval": 10,
+  "retries": 3,
+  "retry_delay": 2,
+  "timeout_ms": 10000,
+  "storage_state": "artifacts/storage_state.json",
+  "state_file": "artifacts/state.json",
+  "changes_file": "artifacts/changes.jsonl",
+  "screenshots_dir": "artifacts/screenshots",
+  "log_file": "artifacts/monitor.log",
+  "browser": { "headless": true, "channel": null, "args": [] },
+  "login": {
+    "url_includes": "/login",
+    "username": "demo",
+    "password": "demo123",
+    "fields": {
+      "username": "#username",
+      "password": "#password",
+      "submit": "button[type=submit]"
+    }
+  }
+}

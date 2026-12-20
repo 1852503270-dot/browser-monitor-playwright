@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 本地配置（真实账号只写在这里，不要提交）
+config.json
+.env
+
+# 运行产物：登录态、cookie、截图、日志、状态
+artifacts/
+*.png
+*.jsonl
+*.cookie
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
